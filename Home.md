@@ -1,4 +1,4 @@
-*Artist: Metallica 
-*Plaadifirma: Formaat
-*Album: The Marke t Square Arena	
-*Avaldusaeg: 2015
+* Artist: Metallica 
+* Plaadifirma: Formaat
+* Album: The Marke t Square Arena	
+* Avaldusaeg: 2015
